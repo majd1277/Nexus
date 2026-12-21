@@ -1,9 +1,12 @@
+
 package org.example.nexus.Code;
+
+import java.time.LocalDate;
 
 public class user {
 
-    private  long PhoneNumber;
-    private  String Name;
+    private long PhoneNumber;
+    private String Name;
     private String username;
     private String passWord;
     private String gmail;
@@ -11,7 +14,18 @@ public class user {
     private calendar calendar;
     private int age;
 
-    public user(long phoneNumber, String name, String username, String passWord, String gmail, Task tasks, calendar calendar, int age) {
+    // XP System
+    private int totalXP = 0;
+    private int level = 1;
+
+    // Streak System
+    private int streak = 0;
+    private LocalDate lastCompletionDate;
+
+    public user(long phoneNumber, String name, String username,
+                String passWord, String gmail, Task tasks,
+                calendar calendar, int age) {
+
         PhoneNumber = phoneNumber;
         Name = name;
         this.username = username;
@@ -22,6 +36,7 @@ public class user {
         this.age = age;
     }
 
+    // Phone Number
     public long getPhoneNumber() {
         return PhoneNumber;
     }
@@ -30,6 +45,7 @@ public class user {
         PhoneNumber = phoneNumber;
     }
 
+    // Name
     public String getName() {
         return Name;
     }
@@ -38,6 +54,7 @@ public class user {
         Name = name;
     }
 
+    // Username
     public String getUsername() {
         return username;
     }
@@ -46,6 +63,7 @@ public class user {
         this.username = username;
     }
 
+    // Password
     public String getPassWord() {
         return passWord;
     }
@@ -54,6 +72,7 @@ public class user {
         this.passWord = passWord;
     }
 
+    // Gmail
     public String getGmail() {
         return gmail;
     }
@@ -62,6 +81,7 @@ public class user {
         this.gmail = gmail;
     }
 
+    // Tasks
     public Task getTasks() {
         return tasks;
     }
@@ -70,6 +90,7 @@ public class user {
         this.tasks = tasks;
     }
 
+    // Calendar
     public calendar getCalendar() {
         return calendar;
     }
@@ -78,15 +99,52 @@ public class user {
         this.calendar = calendar;
     }
 
+    // Age
     public int getAge() {
         return age;
     }
 
     public void setAge(int age) {
         if (age < 12) {
-            System.out.println("under 12 years old cant use this app");
+            System.out.println("Under 12 years old can't use this app");
+        } else {
+            this.age = age;
         }
-       else{ this.age = age;}
+    }
+
+    // XP Getters and Setters
+    public int getTotalXP() {
+        return totalXP;
+    }
+
+    public void setTotalXP(int totalXP) {
+        this.totalXP = totalXP;
+    }
+
+    // Level Getters and Setters
+    public int getLevel() {
+        return level;
+    }
+
+    public void setLevel(int level) {
+        this.level = level;
+    }
+
+    // Streak Getters and Setters
+    public int getStreak() {
+        return streak;
+    }
+
+    public void setStreak(int streak) {
+        this.streak = streak;
+    }
+
+    // Last Completion Date
+    public LocalDate getLastCompletionDate() {
+        return lastCompletionDate;
+    }
+
+    public void setLastCompletionDate(LocalDate lastCompletionDate) {
+        this.lastCompletionDate = lastCompletionDate;
     }
 }
-
