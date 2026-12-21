@@ -1,4 +1,4 @@
-package org.example.nexus.Code;
+package org.example.nexus.Code.Model;
 
 public class user {
 

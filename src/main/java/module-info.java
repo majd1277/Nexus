@@ -14,9 +14,14 @@ module org.example.nexus {
     // السماح للـ JavaFX بالوصول لجميع الحزم الخاصة بك
     opens org.example.nexus to javafx.fxml;
     opens org.example.nexus.Code to javafx.graphics, javafx.fxml;
-    opens org.example.nexus.UI to javafx.graphics, javafx.fxml;
+    opens org.example.nexus.UIAndController to javafx.graphics, javafx.fxml;
+    opens UIAndController to javafx.graphics, javafx.fxml;
 
     exports org.example.nexus;
-    exports org.example.nexus.Code;
-    exports org.example.nexus.UI;
+    exports UIAndController;
+    exports Code.Model;
+    exports Code.AI;
+    exports DB;    exports org.example.nexus.UIAndController;
+    exports org.example.nexus.Code.Model;
+    opens org.example.nexus.Code.Model to javafx.fxml, javafx.graphics;
 }
