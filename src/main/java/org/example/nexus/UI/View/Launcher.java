@@ -1,6 +1,4 @@
-package org.example.nexus;
-
-import javafx.application.Application;
+package org.example.nexus.UI.View;
 
 public class Launcher {
 //    public static void main(String[] args) {

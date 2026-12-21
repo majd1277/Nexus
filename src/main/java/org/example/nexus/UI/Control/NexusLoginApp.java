@@ -1,4 +1,4 @@
-package org.example.nexus.UIAndController;
+package org.example.nexus.UI.Control;
 
 import javafx.application.Application;
 import javafx.geometry.Insets;

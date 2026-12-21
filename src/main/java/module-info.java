@@ -12,10 +12,14 @@ module org.example.nexus {
     requires com.almasb.fxgl.all;
 
     opens org.example.nexus to javafx.fxml, javafx.graphics;
-    opens org.example.nexus.UIAndController to javafx.fxml, javafx.graphics;
+    opens org.example.nexus.UI to javafx.fxml, javafx.graphics;
     opens org.example.nexus.Code.Model to javafx.fxml, javafx.graphics;
 
     exports org.example.nexus;
-    exports org.example.nexus.UIAndController;
+    exports org.example.nexus.UI;
     exports org.example.nexus.Code.Model;
+    exports org.example.nexus.UI.Control;
+    opens org.example.nexus.UI.Control to javafx.fxml, javafx.graphics;
+    exports org.example.nexus.UI.View;
+    opens org.example.nexus.UI.View to javafx.fxml, javafx.graphics;
 }
