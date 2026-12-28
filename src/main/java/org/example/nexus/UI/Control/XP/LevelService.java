@@ -1,5 +1,4 @@
-
-package org.example.nexus.Code;
+package org.example.nexus.UI.Control.XP;
 
 public class LevelService {
 
@@ -9,6 +8,7 @@ public class LevelService {
         int remainingXP = totalXP;
         int requiredXP = 100;
 
+        //kdk
         while (remainingXP >= requiredXP) {
 
             remainingXP -= requiredXP;
@@ -28,4 +28,5 @@ public class LevelService {
         return level;
     }
 }
+
 

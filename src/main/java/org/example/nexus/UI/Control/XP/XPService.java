@@ -1,5 +1,8 @@
+package org.example.nexus.UI.Control.XP;
 
-package org.example.nexus.Code;
+import org.example.nexus.Code.Model.user;
+import org.example.nexus.Code.Model.Task;
+
 
 public class XPService {
 
@@ -32,6 +35,7 @@ public class XPService {
         user.setTotalXP(user.getTotalXP() + reward);
 
         int newLevel = levelService.calculateLevel(user.getTotalXP());
+
         user.setLevel(newLevel);
 
         task.setXPRewarded(true);

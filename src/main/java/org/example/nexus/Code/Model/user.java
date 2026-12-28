@@ -1,4 +1,4 @@
-package org.example.nexus.Code;
+package org.example.nexus.Code.Model;
 
 import java.time.LocalDate;
 
@@ -25,14 +25,15 @@ public class user {
                 String passWord, String gmail, Task tasks,
                 calendar calendar, int age) {
 
-        PhoneNumber = phoneNumber;
-        Name = name;
+        this.PhoneNumber = phoneNumber;
+        this.Name = name;
         this.username = username;
         this.passWord = passWord;
         this.gmail = gmail;
         this.tasks = tasks;
         this.calendar = calendar;
-        this.age = age;
+
+        setAge(age);
     }
 
     // Phone Number
@@ -41,7 +42,7 @@ public class user {
     }
 
     public void setPhoneNumber(long phoneNumber) {
-        PhoneNumber = phoneNumber;
+        this.PhoneNumber = phoneNumber;
     }
 
     // Name
@@ -50,7 +51,7 @@ public class user {
     }
 
     public void setName(String name) {
-        Name = name;
+        this.Name = name;
     }
 
     // Username
@@ -111,31 +112,37 @@ public class user {
         }
     }
 
-    // XP Getters and Setters
+    // XP System
     public int getTotalXP() {
         return totalXP;
     }
 
     public void setTotalXP(int totalXP) {
-        this.totalXP = totalXP;
+        if (totalXP >= 0) {
+            this.totalXP = totalXP;
+        }
     }
 
-    // Level Getters and Setters
+    // Level System
     public int getLevel() {
         return level;
     }
 
     public void setLevel(int level) {
-        this.level = level;
+        if (level >= 1) {
+            this.level = level;
+        }
     }
 
-    // Streak Getters and Setters
+    // Streak System
     public int getStreak() {
         return streak;
     }
 
     public void setStreak(int streak) {
-        this.streak = streak;
+        if (streak >= 0) {
+            this.streak = streak;
+        }
     }
 
     // Last Completion Date
