@@ -1,4 +1,4 @@
-package org.example.nexus.UI;
+package org.example.nexus.UI.Control;
 
 import javafx.application.Application;
 import javafx.geometry.Insets;
@@ -7,8 +7,7 @@ import javafx.scene.Scene;
 import javafx.scene.control.*;
 import javafx.scene.layout.*;
 import javafx.stage.Stage;
-import org.example.nexus.Code.user;
-import org.example.nexus.Code.user;
+import org.example.nexus.Code.Model.user;
 
 import java.util.ArrayList;
 import java.util.List;
