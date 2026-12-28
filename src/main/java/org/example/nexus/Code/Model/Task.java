@@ -9,12 +9,20 @@ public class Task {
     private String bio;
     private boolean IsItDone;
 
-    public Task(LocalDate date, String title, boolean isItToDay, String bio, boolean isItDone) {
+    // AI and XP
+    private int aiScore;
+    private boolean isXPRewarded;
+
+    public Task(LocalDate date, String title, boolean isItToDay,
+                String bio, boolean isItDone) {
         this.date = date;
         this.title = title;
         IsItToDay = isItToDay;
         this.bio = bio;
         IsItDone = isItDone;
+
+        this.aiScore = 0;
+        this.isXPRewarded = false;
     }
 
     public LocalDate getDate() {
@@ -55,5 +63,23 @@ public class Task {
 
     public void setItDone(boolean itDone) {
         IsItDone = itDone;
+    }
+
+    public int getAiScore() {
+        return aiScore;
+    }
+
+    public void setAiScore(int aiScore) {
+        if (aiScore >= 1 && aiScore <= 10) {
+            this.aiScore = aiScore;
+        }
+    }
+
+    public boolean isXPRewarded() {
+        return isXPRewarded;
+    }
+
+    public void setXPRewarded(boolean XPRewarded) {
+        isXPRewarded = XPRewarded;
     }
 }
